@@ -12,4 +12,4 @@ Welcome to the audio-visualizer-python wiki!
 - [Waveform](/djfun/audio-visualizer-python/wiki/Waveform-Component)
 
 ## Developer Information
-- [How a Component Works](/How-a-Component-Works)
+- [How a Component Works](/djfun/audio-visualizer-python/wiki/How-a-Component-Works)
