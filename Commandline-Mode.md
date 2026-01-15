@@ -9,5 +9,7 @@ Projects can be created with the GUI then loaded from the commandline for easy a
     * `avp -c 0 classic help`
     _(component names are "fuzzy searched" so many names will work)_
 * See more commandline options: `avp --help`
-* Run program in debug mode: `avp --debug`
-  * Debugging log files are in the app's config directory (`.config` on Linux, `AppData/Local` on Windows, `Library/Preferences` on macOS)
+* Run program with verbose logging: `avp --verbose`
+  * Debugging log files are in the app's config directory (`.config` on Linux, `AppData/Local` on Windows, `Library/Preferences` on macOS). **Note:** These get overwritten over time to save space.
+* Logs are split up by thread and it's convenient to have them in one file.
+  * Make shortened copy of logs in home folder: `avp --log`
